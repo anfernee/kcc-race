@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-15T20:42:07.169Z",
+  "generatedAt": "2026-11-21T00:15:42.210Z",
   "demo": false,
   "title": "KCC Grand Prix",
   "subtitle": "Merged PRs, closed issues and reviews — as a race",
@@ -159,10 +159,10 @@
       "speed": 1,
       "totals": {
         "pr": 0,
-        "issue": 19,
-        "review": 35,
-        "points": 111,
-        "distance": 111
+        "issue": 29,
+        "review": 38,
+        "points": 154,
+        "distance": 154
       },
       "daily": [
         {
@@ -623,9 +623,15 @@
         },
         {
           "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
+          "issue": 3,
+          "review": 1,
+          "points": 13
+        },
+        {
+          "pr": 0,
+          "issue": 4,
+          "review": 1,
+          "points": 17
         },
         {
           "pr": 0,
@@ -635,21 +641,15 @@
         },
         {
           "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
+          "issue": 1,
+          "review": 1,
+          "points": 5
         },
         {
           "pr": 0,
-          "issue": 0,
+          "issue": 2,
           "review": 0,
-          "points": 0
-        },
-        {
-          "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
+          "points": 8
         },
         {
           "pr": 0,
@@ -1144,6 +1144,110 @@
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15546",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
           "number": 15546
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Greenfield: Align MockGCP logs with RealGCP for BackupDRAutoProtectionPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15841",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15841
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for BackupDRAutoProtectionPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15480",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15480
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for BackupDRAutoProtectionPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15452",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15452
+        },
+        {
+          "type": "review",
+          "day": "2026-11-16",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for BackupDRAutoProtectionPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15461",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15461
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Release BackupDRAutoProtectionPolicy (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15842",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15842
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement MockGCP and Alignment for BackupDRAutoProtectionPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15835",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15835
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for BackupDRAutoProtectionPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15802",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15802
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "ai:feat: KCC support for BackupDRAutoProtectionPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15311",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15311
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for BackupDRAutoProtectionPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15816",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15816
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for AgentRegistryService",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15703",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15703
+        },
+        {
+          "type": "review",
+          "day": "2026-11-19",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for AgentRegistryService",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15705",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15705
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-20",
+          "title": "Greenfield: Align MockGCP logs with RealGCP for AgentRegistryService",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16207",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16207
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-20",
+          "title": "Greenfield: Implement MockGCP and Alignment for AgentRegistryService",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16086",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16086
         }
       ]
     },
@@ -1156,10 +1260,10 @@
       "speed": 1,
       "totals": {
         "pr": 1,
-        "issue": 66,
-        "review": 178,
-        "points": 444,
-        "distance": 444
+        "issue": 112,
+        "review": 212,
+        "points": 662,
+        "distance": 662
       },
       "daily": [
         {
@@ -1585,68 +1689,68 @@
         {
           "pr": 0,
           "issue": 0,
-          "review": 2,
-          "points": 2
+          "review": 0,
+          "points": 0
         },
         {
           "pr": 1,
-          "issue": 1,
+          "issue": 3,
           "review": 4,
+          "points": 18
+        },
+        {
+          "pr": 0,
+          "issue": 2,
+          "review": 2,
           "points": 10
         },
         {
           "pr": 0,
-          "issue": 0,
-          "review": 2,
-          "points": 2
-        },
-        {
-          "pr": 0,
           "issue": 1,
+          "review": 2,
+          "points": 6
+        },
+        {
+          "pr": 0,
+          "issue": 8,
+          "review": 4,
+          "points": 36
+        },
+        {
+          "pr": 0,
+          "issue": 5,
+          "review": 0,
+          "points": 20
+        },
+        {
+          "pr": 0,
+          "issue": 8,
+          "review": 8,
+          "points": 40
+        },
+        {
+          "pr": 0,
+          "issue": 16,
+          "review": 23,
+          "points": 87
+        },
+        {
+          "pr": 0,
+          "issue": 0,
+          "review": 4,
+          "points": 4
+        },
+        {
+          "pr": 0,
+          "issue": 3,
           "review": 5,
-          "points": 9
+          "points": 17
         },
         {
           "pr": 0,
-          "issue": 0,
-          "review": 7,
-          "points": 7
-        },
-        {
-          "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
-        },
-        {
-          "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
-        },
-        {
-          "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
-        },
-        {
-          "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
-        },
-        {
-          "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
-        },
-        {
-          "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
+          "issue": 2,
+          "review": 2,
+          "points": 10
         },
         {
           "pr": 0,
@@ -3487,22 +3591,6 @@
           "number": 13376
         },
         {
-          "type": "review",
-          "day": "2026-11-10",
-          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for DataplexDataAttributeBinding",
-          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/14881",
-          "repo": "GoogleCloudPlatform/k8s-config-connector",
-          "number": 14881
-        },
-        {
-          "type": "review",
-          "day": "2026-11-10",
-          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for NetAppVolume",
-          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/14382",
-          "repo": "GoogleCloudPlatform/k8s-config-connector",
-          "number": 14382
-        },
-        {
           "type": "pr",
           "day": "2026-11-11",
           "title": "ai(skill): remove early blocked kinds resources",
@@ -3517,6 +3605,22 @@
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15422",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
           "number": 15422
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-11",
+          "title": "Release APIHubAPI (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15393",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15393
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-11",
+          "title": "Release NetworkSecurityAddressGroup (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15392",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15392
         },
         {
           "type": "review",
@@ -3549,6 +3653,22 @@
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15298",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
           "number": 15298
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-12",
+          "title": "Release DataplexDataScan (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15406",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15406
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-12",
+          "title": "Release CCInsightsPhraseMatcher (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15405",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15405
         },
         {
           "type": "review",
@@ -3585,42 +3705,74 @@
         {
           "type": "review",
           "day": "2026-11-13",
-          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for CloudDMSConnectionProfile",
-          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15198",
-          "repo": "GoogleCloudPlatform/k8s-config-connector",
-          "number": 15198
-        },
-        {
-          "type": "review",
-          "day": "2026-11-13",
           "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for AgentRegistryService",
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15194",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
           "number": 15194
         },
         {
-          "type": "review",
-          "day": "2026-11-13",
-          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for AIPlatformOnlineEvaluator",
-          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/14948",
-          "repo": "GoogleCloudPlatform/k8s-config-connector",
-          "number": 14948
-        },
-        {
-          "type": "review",
-          "day": "2026-11-13",
-          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for NetAppStoragePool",
-          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/14364",
-          "repo": "GoogleCloudPlatform/k8s-config-connector",
-          "number": 14364
-        },
-        {
-          "type": "review",
+          "type": "issue",
           "day": "2026-11-14",
-          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for DialogflowConversationProfile",
-          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15643",
+          "title": "ai:feat: KCC support for ComputeInterconnectGroup",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15610",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
-          "number": 15643
+          "number": 15610
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-14",
+          "title": "Release VertexAIFeatureOnlineStore (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15578",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15578
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-14",
+          "title": "Release NetworkSecurityBackendAuthenticationConfig (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15577",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15577
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-14",
+          "title": "Release DialogflowConversationDataset (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15575",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15575
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-14",
+          "title": "ai:feat: KCC support for ComputeGlobalVMExtensionPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15527",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15527
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-14",
+          "title": "ai:feat: KCC support for AIPlatformNotebookExecutionJob",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15509",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15509
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-14",
+          "title": "ai:feat: KCC support for AIPlatformContext",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15494",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15494
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-14",
+          "title": "ai:feat: KCC support for AIPlatformArtifact",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15493",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15493
         },
         {
           "type": "review",
@@ -3649,14 +3801,494 @@
         {
           "type": "review",
           "day": "2026-11-14",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for DialogflowConversationProfile",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15123",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15123
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-15",
+          "title": "ai:feat: KCC support for BigQueryRowAccessPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15687",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15687
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-15",
+          "title": "ai:feat: KCC support for CCInsightsQAScorecardRevision",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15672",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15672
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-15",
+          "title": "ai:feat: KCC support for ResourceManagerTagHold",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15662",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15662
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-15",
+          "title": "ai:feat: KCC support for ComputeInterconnectAttachmentGroup",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15654",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15654
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-15",
+          "title": "ai:feat: KCC support for ComputeStoragePool",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15636",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15636
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Release NetworkSecurityInterceptDeployment (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15818",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15818
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Release CCInsightsQAScorecard (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15799",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15799
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for CESTool",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15796",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15796
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Release ApiHubCuration (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15792",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15792
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Release DevConnectAccountConnector (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15790",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15790
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "ai:feat: KCC support for MigrationCenterReport",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15686",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15686
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "ai:feat: KCC support for ConfigPreview",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15637",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15637
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Release DiscoveryEngineControl (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15576",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15576
+        },
+        {
+          "type": "review",
+          "day": "2026-11-16",
+          "title": "chore: release `BigQueryReservationReservationGroup`",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15833",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15833
+        },
+        {
+          "type": "review",
+          "day": "2026-11-16",
+          "title": "chore: release `CloudBuildConnection`",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15830",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15830
+        },
+        {
+          "type": "review",
+          "day": "2026-11-16",
+          "title": "chore: release `NetworkSecurityInterceptDeployment`",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15828",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15828
+        },
+        {
+          "type": "review",
+          "day": "2026-11-16",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for CESTool",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15808",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15808
+        },
+        {
+          "type": "review",
+          "day": "2026-11-16",
+          "title": "chore: release `CCInsightsQAScorecard`",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15807",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15807
+        },
+        {
+          "type": "review",
+          "day": "2026-11-16",
+          "title": "chore: release `ApiHubCuration`",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15795",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15795
+        },
+        {
+          "type": "review",
+          "day": "2026-11-16",
+          "title": "chore: release `DevConnectAccountConnector`",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15793",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15793
+        },
+        {
+          "type": "review",
+          "day": "2026-11-16",
           "title": "chore: release `DiscoveryEngineControl`",
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15581",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
           "number": 15581
         },
         {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Release FTPServer (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15914",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15914
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Align MockGCP logs with RealGCP for FTPServer",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15913",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15913
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement MockGCP and Alignment for FTPServer",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15902",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15902
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for CESTool",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15889",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15889
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for FTPServer",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15885",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15885
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for CESTool",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15867",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15867
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for CESToolset",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15794",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15794
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Release NetworkSecurityGatewaySecurityPolicy (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15791",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15791
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Release DatabaseMigrationConversionWorkspace (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15789",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15789
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for FTPServer",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15611",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15611
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for FTPServer",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15524",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15524
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Release DataplexAsset (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15423",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15423
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement MockGCP and Alignment for DataplexAsset",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15417",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15417
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "ai:feat: KCC support for FTPServer",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15324",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15324
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for DataplexAsset",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15259",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15259
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "ai:feat: KCC support for DataplexAsset",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15125",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15125
+        },
+        {
           "type": "review",
-          "day": "2026-11-14",
+          "day": "2026-11-17",
+          "title": "chore: release `DataformTeamFolder`",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15926",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15926
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for CESTool",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15895",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15895
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for FTPServer",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15891",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15891
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for CESTool",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15872",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15872
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "chore: release `ConfigDeliveryFleetPackage`",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15865",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15865
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "chore: release `NetworkSecurityGatewaySecurityPolicy`",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15821",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15821
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "chore: release `DatabaseMigrationConversionWorkspace`",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15815",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15815
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for CESToolset",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15806",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15806
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for MigrationCenterReport",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15779",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15779
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for MigrationCenterReport",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15759",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15759
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for BigQueryRowAccessPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15732",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15732
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for CCInsightsQAScorecardRevision",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15698",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15698
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for BigQueryRowAccessPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15691",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15691
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for ResourceManagerTagHold",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15688",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15688
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for ResourceManagerTagHold",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15669",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15669
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for ComputeRolloutPlan",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15648",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15648
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for ComputeStoragePool",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15645",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15645
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for ComputeGlobalVMExtensionPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15627",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15627
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for ComputeGlobalVMExtensionPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15548",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15548
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for FTPServer",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15540",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15540
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and generate.sh for AIPlatformNotebookExecutionJob",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15522",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15522
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for AIPlatformExecution",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15514",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15514
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "chore: release `DataplexAsset`",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15264",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15264
+        },
+        {
+          "type": "review",
+          "day": "2026-11-18",
           "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for DesignCenterSpace",
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15412",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
@@ -3664,11 +4296,123 @@
         },
         {
           "type": "review",
-          "day": "2026-11-14",
-          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for DialogflowConversationProfile",
-          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15123",
+          "day": "2026-11-18",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for AIPlatformOnlineEvaluator",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/14948",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
-          "number": 15123
+          "number": 14948
+        },
+        {
+          "type": "review",
+          "day": "2026-11-18",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for NetAppVolume",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/14382",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 14382
+        },
+        {
+          "type": "review",
+          "day": "2026-11-18",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for NetAppStoragePool",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/14364",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 14364
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for FTPUser",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15929",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15929
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for FTPUser",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15919",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15919
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for CESToolset",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15917",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15917
+        },
+        {
+          "type": "review",
+          "day": "2026-11-19",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for FTPUser",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15922",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15922
+        },
+        {
+          "type": "review",
+          "day": "2026-11-19",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for CESToolset",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15918",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15918
+        },
+        {
+          "type": "review",
+          "day": "2026-11-19",
+          "title": "chore: release `ConnectorsConnection`",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15868",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15868
+        },
+        {
+          "type": "review",
+          "day": "2026-11-19",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for DialogflowConversationProfile",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15643",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15643
+        },
+        {
+          "type": "review",
+          "day": "2026-11-19",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for CloudDMSConnectionProfile",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15198",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15198
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-20",
+          "title": "Greenfield: Align MockGCP logs with RealGCP for FTPUser",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16230",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16230
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-20",
+          "title": "Greenfield: Align MockGCP logs with RealGCP for CESToolset",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16228",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16228
+        },
+        {
+          "type": "review",
+          "day": "2026-11-20",
+          "title": "Greenfield: Implement MockGCP and Alignment for AgentRegistryService",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16094",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16094
+        },
+        {
+          "type": "review",
+          "day": "2026-11-20",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for DataplexDataAttributeBinding",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/14881",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 14881
         }
       ]
     },
@@ -3681,10 +4425,10 @@
       "speed": 1,
       "totals": {
         "pr": 0,
-        "issue": 71,
-        "review": 46,
-        "points": 330,
-        "distance": 330
+        "issue": 80,
+        "review": 47,
+        "points": 367,
+        "distance": 367
       },
       "daily": [
         {
@@ -4127,9 +4871,9 @@
         },
         {
           "pr": 0,
-          "issue": 8,
+          "issue": 9,
           "review": 3,
-          "points": 35
+          "points": 39
         },
         {
           "pr": 0,
@@ -4145,15 +4889,15 @@
         },
         {
           "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
+          "issue": 6,
+          "review": 1,
+          "points": 25
         },
         {
           "pr": 0,
-          "issue": 0,
+          "issue": 2,
           "review": 0,
-          "points": 0
+          "points": 8
         },
         {
           "pr": 0,
@@ -5110,6 +5854,14 @@
         {
           "type": "issue",
           "day": "2026-11-13",
+          "title": "[dlp] Fix correctness, concurrency, and design practices in DLPContentPolicy direct controller and MockGCP",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15465",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15465
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-13",
           "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for ComputeCrossSiteNetwork",
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15376",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
@@ -5170,6 +5922,78 @@
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15633",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
           "number": 15633
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "ai:feat: KCC support for CESDeployment",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15766",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15766
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "ai:feat: KCC support for AIPlatformBatchPredictionJob",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15765",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15765
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Greenfield: Release ComputeCrossSiteNetwork (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15634",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15634
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Greenfield: Implement MockGCP and Alignment for ComputeCrossSiteNetwork",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15622",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15622
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for ComputeCrossSiteNetwork",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15591",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15591
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "ai:feat: KCC support for ComputeCrossSiteNetwork",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15315",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15315
+        },
+        {
+          "type": "review",
+          "day": "2026-11-16",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for ComputeCrossSiteNetwork",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15607",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15607
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "ai:feat: KCC support for CESGuardrail",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15854",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15854
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "ai:feat: KCC support for ComputeInstantSnapshotGroup",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15798",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15798
         }
       ]
     },
@@ -5182,10 +6006,10 @@
       "speed": 1,
       "totals": {
         "pr": 0,
-        "issue": 128,
-        "review": 95,
-        "points": 607,
-        "distance": 607
+        "issue": 136,
+        "review": 97,
+        "points": 641,
+        "distance": 641
       },
       "daily": [
         {
@@ -5629,8 +6453,8 @@
         {
           "pr": 0,
           "issue": 3,
-          "review": 1,
-          "points": 13
+          "review": 0,
+          "points": 12
         },
         {
           "pr": 0,
@@ -5641,8 +6465,8 @@
         {
           "pr": 0,
           "issue": 0,
-          "review": 0,
-          "points": 0
+          "review": 1,
+          "points": 1
         },
         {
           "pr": 0,
@@ -5652,21 +6476,21 @@
         },
         {
           "pr": 0,
-          "issue": 0,
+          "issue": 1,
+          "review": 1,
+          "points": 5
+        },
+        {
+          "pr": 0,
+          "issue": 7,
           "review": 0,
-          "points": 0
+          "points": 28
         },
         {
           "pr": 0,
           "issue": 0,
-          "review": 0,
-          "points": 0
-        },
-        {
-          "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
+          "review": 1,
+          "points": 1
         },
         {
           "pr": 0,
@@ -7481,14 +8305,6 @@
           "number": 15402
         },
         {
-          "type": "review",
-          "day": "2026-11-13",
-          "title": "Greenfield: Prepopulate direct KRM types, identity, and generate.sh for AIPlatformNotebookExecutionJob",
-          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15522",
-          "repo": "GoogleCloudPlatform/k8s-config-connector",
-          "number": 15522
-        },
-        {
           "type": "issue",
           "day": "2026-11-14",
           "title": "Greenfield: Release CESApp (remove it from BLOCKED_KINDS)",
@@ -7519,6 +8335,94 @@
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15128",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
           "number": 15128
+        },
+        {
+          "type": "review",
+          "day": "2026-11-15",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for ConfigPreview",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15646",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15646
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for DataplexAsset",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15259",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15259
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and generate.sh for AIPlatformNotebookExecutionJob",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15522",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15522
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Release DesignCenterSpace (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16034",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16034
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Align MockGCP logs with RealGCP for DesignCenterSpace",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16033",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16033
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Implement MockGCP and Alignment for DesignCenterSpace",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16014",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16014
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for DesignCenterSpace",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15981",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15981
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for DesignCenterSpace",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15454",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15454
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for DesignCenterSpace",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15404",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15404
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "ai:feat: KCC support for DesignCenterSpace",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15322",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15322
+        },
+        {
+          "type": "review",
+          "day": "2026-11-19",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for CCInsightsIssueModel",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16097",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16097
         }
       ]
     },
@@ -7531,10 +8435,10 @@
       "speed": 1,
       "totals": {
         "pr": 0,
-        "issue": 64,
-        "review": 51,
-        "points": 307,
-        "distance": 307
+        "issue": 92,
+        "review": 69,
+        "points": 437,
+        "distance": 437
       },
       "daily": [
         {
@@ -7984,8 +8888,8 @@
         {
           "pr": 0,
           "issue": 1,
-          "review": 1,
-          "points": 5
+          "review": 0,
+          "points": 4
         },
         {
           "pr": 0,
@@ -7995,33 +8899,33 @@
         },
         {
           "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
+          "issue": 8,
+          "review": 3,
+          "points": 35
         },
         {
           "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
+          "issue": 6,
+          "review": 3,
+          "points": 27
         },
         {
           "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
+          "issue": 7,
+          "review": 5,
+          "points": 33
         },
         {
           "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
+          "issue": 6,
+          "review": 3,
+          "points": 27
         },
         {
           "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
+          "issue": 1,
+          "review": 5,
+          "points": 9
         },
         {
           "pr": 0,
@@ -8998,12 +9902,380 @@
           "number": 15659
         },
         {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Greenfield: Align MockGCP logs with RealGCP for ObservabilityTraceScope",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15845",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15845
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for ComputeHealthSource",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15831",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15831
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Greenfield: Release ComputeHealthAggregationPolicy (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15661",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15661
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Greenfield: Implement MockGCP and Alignment for ComputeHealthAggregationPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15628",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15628
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for ComputeHealthAggregationPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15601",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15601
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for ObservabilityTraceScope",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15473",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15473
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for ObservabilityTraceScope",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15403",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15403
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "ai:feat: KCC support for ComputeHealthAggregationPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15316",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15316
+        },
+        {
           "type": "review",
-          "day": "2026-11-14",
+          "day": "2026-11-16",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for ComputeHealthSource",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15836",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15836
+        },
+        {
+          "type": "review",
+          "day": "2026-11-16",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for ComputeHealthAggregationPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15606",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15606
+        },
+        {
+          "type": "review",
+          "day": "2026-11-16",
           "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for ObservabilityTraceScope",
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15415",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
           "number": 15415
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for ComputeHealthSource",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15888",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15888
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for ComputeHealthSource",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15853",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15853
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Release ObservabilityTraceScope (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15846",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15846
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement MockGCP and Alignment for ObservabilityTraceScope",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15840",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15840
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for ObservabilityTraceScope",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15813",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15813
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "ai:feat: KCC support for ObservabilityTraceScope",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15327",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15327
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for ComputeHealthSource",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15897",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15897
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for ComputeHealthSource",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15857",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15857
+        },
+        {
+          "type": "review",
+          "day": "2026-11-17",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for ObservabilityTraceScope",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15832",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15832
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for ComputeCompositeHealthCheck",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16042",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16042
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for ComputeCompositeHealthCheck",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16025",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16025
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Release ComputeHealthSource (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15989",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15989
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Align MockGCP logs with RealGCP for ComputeHealthSource",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15985",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15985
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Implement MockGCP and Alignment for ComputeHealthSource",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15932",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15932
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for GeminiDataAnalyticsDataAgent",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15427",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15427
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "ai:feat: KCC support for ComputeHealthSource",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15318",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15318
+        },
+        {
+          "type": "review",
+          "day": "2026-11-18",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for ComputeCompositeHealthCheck",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16044",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16044
+        },
+        {
+          "type": "review",
+          "day": "2026-11-18",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for ComputeCompositeHealthCheck",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16028",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16028
+        },
+        {
+          "type": "review",
+          "day": "2026-11-18",
+          "title": "chore: release `ComputeHealthSource`",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15991",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15991
+        },
+        {
+          "type": "review",
+          "day": "2026-11-18",
+          "title": "Greenfield: Implement MockGCP and Alignment for ComputeHealthSource",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15960",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15960
+        },
+        {
+          "type": "review",
+          "day": "2026-11-18",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for GeminiDataAnalyticsDataAgent",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15432",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15432
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Release ComputeCompositeHealthCheck (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16164",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16164
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Align MockGCP logs with RealGCP for ComputeCompositeHealthCheck",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16159",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16159
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Implement MockGCP and Alignment for ComputeCompositeHealthCheck",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16124",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16124
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for ComputeCompositeHealthCheck",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16062",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16062
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "ai:feat: KCC support for ComputeCompositeHealthCheck",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15314",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15314
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "ai:feat: KCC support for MigrationcenterImportJob",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/13259",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 13259
+        },
+        {
+          "type": "review",
+          "day": "2026-11-19",
+          "title": "Greenfield: Release ComputeCompositeHealthCheck (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16167",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16167
+        },
+        {
+          "type": "review",
+          "day": "2026-11-19",
+          "title": "Greenfield: Implement MockGCP and Alignment for ComputeCompositeHealthCheck",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16129",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16129
+        },
+        {
+          "type": "review",
+          "day": "2026-11-19",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for ComputeCompositeHealthCheck",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16080",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16080
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-20",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for DiscoveryEngineWidgetConfig",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15181",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15181
+        },
+        {
+          "type": "review",
+          "day": "2026-11-20",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for GeminiDataAnalyticsDataAgent",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15984",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15984
+        },
+        {
+          "type": "review",
+          "day": "2026-11-20",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for DiscoveryEngineACLConfig",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15204",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15204
+        },
+        {
+          "type": "review",
+          "day": "2026-11-20",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for DiscoveryEngineWidgetConfig",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15200",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15200
+        },
+        {
+          "type": "review",
+          "day": "2026-11-20",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for DiscoveryEngineCMEKConfig",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15191",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15191
+        },
+        {
+          "type": "review",
+          "day": "2026-11-20",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and generate.sh for DiscoveryEngineAssistant",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15188",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15188
         }
       ]
     },
@@ -9016,10 +10288,10 @@
       "speed": 1,
       "totals": {
         "pr": 0,
-        "issue": 11,
-        "review": 13,
-        "points": 57,
-        "distance": 57
+        "issue": 25,
+        "review": 15,
+        "points": 115,
+        "distance": 115
       },
       "daily": [
         {
@@ -9492,21 +10764,21 @@
         },
         {
           "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
+          "issue": 7,
+          "review": 1,
+          "points": 29
         },
         {
           "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
+          "issue": 2,
+          "review": 1,
+          "points": 9
         },
         {
           "pr": 0,
-          "issue": 0,
+          "issue": 5,
           "review": 0,
-          "points": 0
+          "points": 20
         },
         {
           "pr": 0,
@@ -9761,6 +11033,134 @@
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/12614",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
           "number": 12614
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Release DesignCenterSpace (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16034",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16034
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Align MockGCP logs with RealGCP for DesignCenterSpace",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16033",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16033
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Implement MockGCP and Alignment for DesignCenterSpace",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16014",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16014
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for DesignCenterSpace",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15981",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15981
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for DesignCenterSpace",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15454",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15454
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for DesignCenterSpace",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15404",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15404
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "ai:feat: KCC support for DesignCenterSpace",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15322",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15322
+        },
+        {
+          "type": "review",
+          "day": "2026-11-18",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for DesignCenterSpace",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15412",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15412
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for MemorystoreACLPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15560",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15560
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for MemorystoreACLPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15523",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15523
+        },
+        {
+          "type": "review",
+          "day": "2026-11-19",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for MemorystoreACLPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15547",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15547
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-20",
+          "title": "Greenfield: Release MemorystoreACLPolicy (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16213",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16213
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-20",
+          "title": "Greenfield: Align MockGCP logs with RealGCP for MemorystoreACLPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16210",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16210
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-20",
+          "title": "Greenfield: Implement MockGCP and Alignment for MemorystoreACLPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16183",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16183
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-20",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for MemorystoreACLPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16170",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16170
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-20",
+          "title": "ai:feat: KCC support for MemorystoreACLPolicy",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15325",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15325
         }
       ]
     },
@@ -9773,10 +11173,10 @@
       "speed": 1,
       "totals": {
         "pr": 2,
-        "issue": 67,
-        "review": 39,
-        "points": 311,
-        "distance": 311
+        "issue": 83,
+        "review": 40,
+        "points": 376,
+        "distance": 376
       },
       "daily": [
         {
@@ -10220,8 +11620,8 @@
         {
           "pr": 0,
           "issue": 4,
-          "review": 1,
-          "points": 17
+          "review": 0,
+          "points": 16
         },
         {
           "pr": 0,
@@ -10231,27 +11631,27 @@
         },
         {
           "pr": 0,
-          "issue": 0,
+          "issue": 2,
           "review": 0,
-          "points": 0
+          "points": 8
         },
         {
           "pr": 0,
-          "issue": 0,
+          "issue": 2,
           "review": 0,
-          "points": 0
+          "points": 8
         },
         {
           "pr": 0,
-          "issue": 0,
+          "issue": 3,
           "review": 0,
-          "points": 0
+          "points": 12
         },
         {
           "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
+          "issue": 9,
+          "review": 2,
+          "points": 38
         },
         {
           "pr": 0,
@@ -11184,8 +12584,144 @@
           "number": 15328
         },
         {
+          "type": "issue",
+          "day": "2026-11-15",
+          "title": "ai:feat: KCC support for MigrationCenterReportConfig",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15710",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15710
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-15",
+          "title": "ai:feat: KCC support for DataplexEntity",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15693",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15693
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "ai:feat: KCC support for AIPlatformModelMonitor",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15718",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15718
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-16",
+          "title": "ai:feat: KCC support for DataplexPartition",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15690",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15690
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "ai:feat: KCC support for BigtableCluster",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15726",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15726
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for AgentIdentityAuthProvider",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15401",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15401
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-17",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for AgentIdentityAuthProvider",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15356",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15356
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Release AgentIdentityAuthProvider (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16027",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16027
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Align MockGCP logs with RealGCP for AgentIdentityAuthProvider",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16026",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16026
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Implement MockGCP and Alignment for AgentIdentityAuthProvider",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15987",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15987
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for AgentIdentityAuthProvider",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15939",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15939
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Release DialogflowCompanionAgent (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15488",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15488
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Implement MockGCP and Alignment for DialogflowCompanionAgent",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15484",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15484
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for DialogflowCompanionAgent",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15457",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15457
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "ai:feat: KCC support for DialogflowCompanionAgent",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15323",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15323
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-18",
+          "title": "ai:feat: KCC support for AgentIdentityAuthProvider",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15310",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15310
+        },
+        {
           "type": "review",
-          "day": "2026-11-13",
+          "day": "2026-11-18",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for DialogflowCompanionAgent",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15470",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15470
+        },
+        {
+          "type": "review",
+          "day": "2026-11-18",
           "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for NetAppStoragePool",
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/14364",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
@@ -12247,10 +13783,10 @@
       "speed": 2,
       "totals": {
         "pr": 0,
-        "issue": 5,
+        "issue": 11,
         "review": 0,
-        "points": 20,
-        "distance": 40
+        "points": 44,
+        "distance": 88
       },
       "daily": [
         {
@@ -12729,15 +14265,15 @@
         },
         {
           "pr": 0,
-          "issue": 0,
+          "issue": 1,
           "review": 0,
-          "points": 0
+          "points": 4
         },
         {
           "pr": 0,
-          "issue": 0,
+          "issue": 5,
           "review": 0,
-          "points": 0
+          "points": 20
         },
         {
           "pr": 0,
@@ -12840,6 +14376,54 @@
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15119",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
           "number": 15119
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for DialogflowConversationProfile",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15630",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15630
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-20",
+          "title": "Greenfield: Release DialogflowConversationProfile (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16203",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16203
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-20",
+          "title": "Greenfield: Align MockGCP logs with RealGCP for DialogflowConversationProfile",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16201",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16201
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-20",
+          "title": "Greenfield: Implement MockGCP and Alignment for DialogflowConversationProfile",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16190",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16190
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-20",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for DialogflowConversationProfile",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16172",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16172
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-20",
+          "title": "ai:feat: KCC support for DialogflowConversationProfile",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/13595",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 13595
         }
       ]
     },
@@ -12852,10 +14436,10 @@
       "speed": 2,
       "totals": {
         "pr": 0,
-        "issue": 7,
+        "issue": 14,
         "review": 2,
-        "points": 30,
-        "distance": 60
+        "points": 58,
+        "distance": 116
       },
       "daily": [
         {
@@ -13334,9 +14918,9 @@
         },
         {
           "pr": 0,
-          "issue": 0,
+          "issue": 7,
           "review": 0,
-          "points": 0
+          "points": 28
         },
         {
           "pr": 0,
@@ -13477,6 +15061,62 @@
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/13315",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
           "number": 13315
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Release LustreInstance (remove it from BLOCKED_KINDS)",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16163",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16163
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Align MockGCP logs with RealGCP for LustreInstance",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16160",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16160
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Implement MockGCP and Alignment for LustreInstance",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16149",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16149
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for LustreInstance",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16121",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 16121
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Triage judgement queue and finalize direct KRM types and identity for LustreInstance",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15262",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15262
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for LustreInstance",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15169",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15169
+        },
+        {
+          "type": "issue",
+          "day": "2026-11-19",
+          "title": "ai:feat: KCC support for LustreInstance",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/13255",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 13255
         }
       ]
     },
@@ -13490,9 +15130,9 @@
       "totals": {
         "pr": 0,
         "issue": 54,
-        "review": 37,
-        "points": 253,
-        "distance": 506
+        "review": 39,
+        "points": 255,
+        "distance": 510
       },
       "daily": [
         {
@@ -13930,18 +15570,6 @@
         {
           "pr": 0,
           "issue": 0,
-          "review": 2,
-          "points": 2
-        },
-        {
-          "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
-        },
-        {
-          "pr": 0,
-          "issue": 0,
           "review": 1,
           "points": 1
         },
@@ -13972,14 +15600,26 @@
         {
           "pr": 0,
           "issue": 0,
-          "review": 0,
-          "points": 0
+          "review": 1,
+          "points": 1
         },
         {
           "pr": 0,
           "issue": 0,
           "review": 0,
           "points": 0
+        },
+        {
+          "pr": 0,
+          "issue": 0,
+          "review": 2,
+          "points": 2
+        },
+        {
+          "pr": 0,
+          "issue": 0,
+          "review": 1,
+          "points": 1
         },
         {
           "pr": 0,
@@ -14757,19 +16397,35 @@
         },
         {
           "type": "review",
-          "day": "2026-11-12",
-          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for DialogflowTool",
-          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/14950",
+          "day": "2026-11-17",
+          "title": "chore: release `ConfigDeliveryFleetPackage`",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15865",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
-          "number": 14950
+          "number": 15865
         },
         {
           "type": "review",
-          "day": "2026-11-14",
+          "day": "2026-11-19",
+          "title": "chore: release `ConnectorsConnection`",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15868",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 15868
+        },
+        {
+          "type": "review",
+          "day": "2026-11-19",
           "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for AIPlatformTensorboardRun",
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15199",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
           "number": 15199
+        },
+        {
+          "type": "review",
+          "day": "2026-11-20",
+          "title": "Greenfield: Prepopulate direct KRM types, identity, and judgement queue for DialogflowTool",
+          "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/14950",
+          "repo": "GoogleCloudPlatform/k8s-config-connector",
+          "number": 14950
         }
       ]
     },
@@ -16559,38 +18215,38 @@
         {
           "pr": 0,
           "issue": 0,
+          "review": 0,
+          "points": 0
+        },
+        {
+          "pr": 0,
+          "issue": 0,
+          "review": 0,
+          "points": 0
+        },
+        {
+          "pr": 0,
+          "issue": 0,
+          "review": 0,
+          "points": 0
+        },
+        {
+          "pr": 0,
+          "issue": 0,
+          "review": 0,
+          "points": 0
+        },
+        {
+          "pr": 0,
+          "issue": 0,
+          "review": 0,
+          "points": 0
+        },
+        {
+          "pr": 0,
+          "issue": 0,
           "review": 1,
           "points": 1
-        },
-        {
-          "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
-        },
-        {
-          "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
-        },
-        {
-          "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
-        },
-        {
-          "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
-        },
-        {
-          "pr": 0,
-          "issue": 0,
-          "review": 0,
-          "points": 0
         },
         {
           "pr": 0,
@@ -16772,7 +18428,7 @@
         },
         {
           "type": "review",
-          "day": "2026-11-13",
+          "day": "2026-11-18",
           "title": "Greenfield: Implement direct controller, E2E fixtures, and fuzzer for AIPlatformOnlineEvaluator",
           "url": "https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/14948",
           "repo": "GoogleCloudPlatform/k8s-config-connector",
